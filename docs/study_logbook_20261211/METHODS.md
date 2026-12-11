@@ -1,6 +1,6 @@
 # Choosing the next HPS bump-hunt calibration
 
-Emrys’s working preference on December 11 is to carry **0.050 and 0.075** forward. These are cubic-spline knot spacings in the natural logarithm of reconstructed mass. Keep 0.050 as the graded December 9 reference and test 0.075 alongside it. At the same local threshold, 0.075 localized four more injections on the December 8 receiver set. The 78 MeV interval check and the high-mass peak pattern are the two main reasons to run another challenge before adopting it for physics results. [December 11 replay](evidence/challenge_v2_replay.csv)
+**0.075 leads the organizer's retrospective grading** of the December 8 receiver set. It localized four more injections at the local threshold and reduced the median yield error from 3.5 to 2.6 times the ideal error. Carry 0.075 into independent validation and keep 0.050 as the December 9 reference. These are cubic-spline knot spacings in the natural logarithm of reconstructed mass. The 78 MeV interval check and persistent high-mass feature are priorities before adopting a procedure for physics results. [Organizer grade](ORGANIZER_GRADE.md)
 
 ## What the fixed-donor challenge measured
 
@@ -8,7 +8,7 @@ Each fit used the measured 1% donor, a detector-MC continuum, the native signal 
 
 In the local +3 comparison, 0.075 localized 12/27 injections and flagged 3/23 nulls. The 0.050 fit localized 8/27 and flagged 4/23 nulls. At the independently ranked scan-wide threshold the localized counts reversed to 7/27 and 8/27, with 0/23 and 1/23 nulls flagged. This distinction matters when choosing a discovery rule. The spline global ranks use 40 reference maxima with steps of 1/41. The scorer protocol preserves its December 10 truth-access rule. December 11 scoring joined the released key only after the fits and decisions were frozen. The profiled piecewise method uses the larger of two family-specific ranks. All five pointwise upper limits included the expected yields of all 27 injected spectra on this challenge. [Replay of all five methods](evidence/challenge_v2_replay.csv)
 
-In 16 of all 50 spectra, the 0.075 maximum fell between 225 and 229 MeV. This count includes maxima below threshold and mixes signal and background. At 0.100, 26 spectra peaked at 65 or 66 MeV. Both patterns can be tested with fresh background spectra. [Peak counts by pole and decision subset](evidence/methods/spline_peak_counts.csv)
+In 16 of all 50 spectra, the 0.075 maximum fell between 225 and 229 MeV, including maxima below threshold. The organizer grade attributes two of the three local background flags to 229 MeV and the third to 165 MeV. At 0.100, 26 spectra peaked at 65 or 66 MeV. Fresh backgrounds can test how the peak distributions transfer. [Peak counts by pole and decision subset](evidence/methods/spline_peak_counts.csv) · [Organizer diagnostics](ORGANIZER_GRADE.md#what-changed-in-the-spectrum)
 
 ## When the donor can also contain signal
 

@@ -2,11 +2,12 @@
 
 **November 17–December 11, 2026**
 
-Keep the **0.050 spline as the organizer-graded reference** and advance **0.075 for independent validation**. Both spacings are knot intervals in natural-log mass. The frozen challenge runs used the measured 1% donor, a 40.375 MeV fit start, and the same residual GP and signal templates.
+**0.075 is the current leading candidate.** The organizer graded it as the best submitted return so far on the data-shaped v2 challenge. Keep **0.050 as the graded reference** for the next independent comparison. Both spacings are knot intervals in natural-log mass. The frozen runs used the measured 1% donor, a 40.375 MeV fit start, and the same residual GP and signal templates. [Organizer grade](ORGANIZER_GRADE.md)
 
 | Need | Open |
 |---|---|
 | Follow the studies in order | [Timeline](TIMELINE.md) |
+| Review the leading candidate's grade and remaining false peaks | [Organizer grade](ORGANIZER_GRADE.md) |
 | Compare the spline, ATLAS-inspired, CMS-inspired, and piecewise methods | [Methods and follow-up study](METHODS.md) |
 | Reproduce the frozen challenge scores | [Replay instructions](REPLAY.md) |
 | Review the shared-signal sensitivity figures and underlying numbers | [Figure guide](FIGURES.md) |
@@ -14,7 +15,7 @@ Keep the **0.050 spline as the organizer-graded reference** and advance **0.075 
 
 ## December 11 truth replay
 
-The December 8 data-shaped v2 challenge has 27 injected and 23 background-only spectra. The December 11 truth file reproduced the released 0.050 grade for the archived 40.375 MeV return. The other values below are retrospective scores of the saved fits using that key. The local flag is any signed profile score at least 3. The global flag uses each method's saved scan-rank p-value at most 0.05 over 60–240 MeV. Localization means the fitted peak is within one native signal core width of the injected reconstructed center. [Aggregate replay table](evidence/challenge_v2_replay.csv)
+The December 8 data-shaped v2 challenge has 27 injected and 23 background-only spectra. The December 11 replay reproduced the original 0.050 grade and agrees with the later 0.075 organizer grade on the reported detection counts, yield inclusion and rounded pulls. The table includes the replay's additional method-specific global localization counts. The local flag is any signed profile score at least 3. The global flag uses each method's saved scan-rank p-value at most 0.05 over 60–240 MeV. Localization means the fitted peak is within one native signal core width of the injected reconstructed center. [Aggregate replay table](evidence/challenge_v2_replay.csv) · [Organizer's two-spline comparison](ORGANIZER_GRADE.md)
 
 | Frozen method | Localized / 27 at local threshold | Elsewhere / 27 at local threshold | Background flags / 23 at local threshold | Localized / 27 at global threshold | Background flags / 23 at global threshold |
 |---|---:|---:|---:|---:|---:|
