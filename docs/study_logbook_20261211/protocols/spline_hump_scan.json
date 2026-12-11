@@ -1,0 +1,10 @@
+{
+  "fit_pole_grid_MeV": [60,126,1],
+  "true_poles_MeV": [78,96,121],
+  "common_amplitude_multiples":[1,2],
+  "arms":["s050","s075","s100"],
+  "parents":"Null all 100 identified source-matched MCv2 spectra, parent IDs 0..49 independent references and 50..99 validation. Evaluate injections on validation IDs 50..99 only. Identical physical donor/complement pairs, dose/seed, basis, priors and full shared-signal profiler as in the completed five-anchor protocol. Test every one of 67 pole hypotheses for every injected and background spectrum.",
+  "discovery_statistic":"Maximum signed profile root across all 67 tested pole masses in the 60-126 MeV generated-pole hump. Deterministic ascending-pole tie-break. Independently calibrated 5% upper rank (threshold second-largest of 50 reference maxima; effective size 2/51) and matched 4% empirical ROC (threshold midpoint of second/third highest validation null maxima).",
+  "localization":"A detected peak is correctly localized when the distance between the reconstructed core center at its fitted pole and at the injected pole is no larger than one reconstructed native core sigma at the injected pole. Count both any discovery and localized discoveries out of the 50 injected spectra.",
+  "precision":"Pair all resampled spectrum IDs across both methods, all injections and the zero-dose score. For the independent-reference threshold resample reference IDs independently; for matched ROC recompute each threshold within the resampled holdout IDs. Report bootstrap differences in flag and localization probabilities."
+}

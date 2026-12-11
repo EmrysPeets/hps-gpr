@@ -1,0 +1,10 @@
+{
+    "scope": "Latest fixed-total receiver challenge at 136231363 entries only. No challenge receiver or measured open data used to select the fit.",
+    "carrier": "Equal mixture of measured 1% smooth nominal and detector-MC-ratio central probabilities. Conditional on the measured donor.",
+    "shape_kernel": "Second moments around carrier of independent 64 nominal and first ten ratio training variations, equal family weights, plus squared-exponential fractional GP floor. The next ten ratio shapes and 128 independent nominal draws score settings.",
+    "parameters": {"blind_u":[1.75,2.5,3.25],"left_u":[6,10,16],"right_u":[6,10,16],"kernel_pairs":[[3,0.0025],[6,0.006],[6,0.0005]],"local_polynomial_degree":[0,1,2]},
+    "profiling": "Universal kriging from sideband-only data, with flat polynomial normalization/slope/curvature as selected. Whole-bin centers define mask and window. Final GLS conditional signal score uses exact empirical flow-normalized tails in both mask and sidebands.",
+    "deformations": "Odd finite differences for width scales 0.95 and 1.05 and shifts -0.1u and +0.1u projected out exactly. Symmetric departures regularized at 50 times known-background counting error.",
+    "selection": "Seven anchors every 30 MeV from 60 through 240 MeV. Over all integer masses within <30 MeV of anchor require max central spurious yield <0.35 counting errors and max of individual fixed-total template response errors <0.035. Choose lowest median worst-family RMS divided by known-continuum error among passing candidates. If none pass minimize max relative criterion violation then RMS. Blend the two adjacent per-pole contrasts with a raised cosine and freeze one full-scan operator.",
+    "inference": "Separate simulation calibration sets the final pointwise and scan inference. Training RMS is descriptive."
+}
