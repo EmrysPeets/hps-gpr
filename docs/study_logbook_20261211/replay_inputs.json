@@ -1,0 +1,64 @@
+{
+  "challenge": "challenge50_data_10pct_v2",
+  "truth_sha256": "608ffda0411cecedc43ea2b2967a744c3b0134f84da70fbdc514bbf6ceafb90d",
+  "receiver": {
+    "path": "studies/data1pct_calib_20261208/inputs/challenge50_data_10pct_v2.npz",
+    "sha256": "f24ca543a6887c3cb782b58fddcd5fde1a1f526ebe52d1ac53453c774b31185f"
+  },
+  "template": {
+    "path": "studies/blind_gp_20261207/inputs/2021_signal_templates_MeV.npz",
+    "sha256": "cb79b45fdc3d1aa712ae056ed5ec202cdb59c83c0ec22b5481abb59f34600fa9"
+  },
+  "scorer": {
+    "path": "studies/ratio1pct_challenge_20261209/transfer/score.py",
+    "sha256": "c406aa8aa6f65a81b934e0531d8bfdeeaf9d4912352cb19bef25e1b7ee0d5381",
+    "vendored_functions": [
+      "rate",
+      "score_frames"
+    ],
+    "vendored_path": "scoring.py"
+  },
+  "organizer_grade": {
+    "path": "studies/spline_spacing_hump_20261210/scorer/organizer_scores.csv",
+    "sha256": "8269611b250113834a5fa6fe862cb5a068dd0680d33afd4367e5dc7639d96666",
+    "logbook_path": "evidence/timeline/v2_organizer_baseline.csv"
+  },
+  "returns": [
+    {
+      "method": "s050",
+      "path": "output/pdf/hump_polynomial_20261210/scorer/archived_spline_start40p375_v2.zip",
+      "detected_rule": "local",
+      "zip_sha256": "be8f46cf8405fe045679e22a27ed5276982a615bd4088fa58621d7a8d13e1ddd",
+      "scan_sha256": "5221e81a347211034aba098c8b958316e62077727f101e4bfe84666ddb00ff4c",
+      "summary_sha256": "e076d8c7d36bf200a4ac593ae1c07c0cc36c026525d2b68c9c7d9de82bcea964"
+    },
+    {
+      "method": "s075",
+      "path": "output/pdf/spline_spacing_hump_20261210/scorer/s075",
+      "detected_rule": "local",
+      "scan_sha256": "0a923de71b4bbd2d83e565b087324211a47cd157473a409f435ecef59761ddd5",
+      "summary_sha256": "c38f97ab8b3013d9f82d937528192986b28e6717f675b75bc75a6cb75ba6b755"
+    },
+    {
+      "method": "s100",
+      "path": "output/pdf/spline_spacing_hump_20261210/scorer/s100",
+      "detected_rule": "local",
+      "scan_sha256": "7ce3bd6b38a06acfc0e1dcdb17c29a207a385ace84d76aebf1964db489ce891e",
+      "summary_sha256": "eabef04f1cb1e71de0b59e808d624eee35e4265f5db34e8377e5447df4e31625"
+    },
+    {
+      "method": "piecewise_u",
+      "path": "study_results/piecewise_u_20261210/evaluation/extended/scorer_returns/challenge50_data_10pct_v2",
+      "detected_rule": "local",
+      "scan_sha256": "799e324e300aecd0c58e505c729024e77421ef499d0a210c6bc77ae03a4dca60",
+      "summary_sha256": "67d46e46eb1dad32eea321241e2b1fe37a55225dec3ec882cf31cd4f85b5ad74"
+    },
+    {
+      "method": "piecewise_profile",
+      "path": "study_results/piecewise_profile_20261210/check/correction/primary",
+      "detected_rule": "global",
+      "scan_sha256": "6aa642700185ed3db6b3c59dd006ce950bd57a79110b8e496d29787ff4089748",
+      "summary_sha256": "48a3e9eaf716c8ed29ad57c4a664f2cdbde59eafce448675e309fe0424f5c895"
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "title": "HPS bump-hunt study logbook",
+  "dates": {
+    "first": "2026-11-17",
+    "last": "2026-12-11"
+  },
+  "path_convention": "File keys are relative to this logbook. Archive sources are relative to the original HPS-GPR study workspace.",
+  "files": {
+    "FIGURES.md": {
+      "sha256": "fde1cee5a7b4227e8bdf7a50d34006cc0b824e1dacfea121fb57305a1c70ed82"
+    },
+    "METHODS.md": {
+      "sha256": "ac12fc5ee19e323a9be15480c9c24722b33fb875a8394f0ff269af37d42d52c0"
+    },
+    "README.md": {
+      "sha256": "e555271ff71602cf293f83a3567689f4e8ea84f3cf016133bd022c4c9611c7f7"
+    },
+    "REPLAY.md": {
+      "sha256": "66036291d05242707385684009f081d4d33866db6f61b718d92c0d0848047c7d"
+    },
+    "TIMELINE.md": {
+      "sha256": "4f7c75c7bf4562882f3b529679e006d5c37ded6ed9afa7cc6da583a8f7029059"
+    },
+    "evidence/challenge_v2_replay.csv": {
+      "sha256": "b7266b06173dca928f395861d2dcba0b34395d80d7aed895ec871a7f55c70342",
+      "derived_with": "replay.py",
+      "input_provenance": "replay_inputs.json"
+    },
+    "evidence/methods/atlas_regions.csv": {
+      "sha256": "99f328b1aa319b2ce48e184c849ae7a957144920d041baeddaa7115c7003db0a",
+      "archive_sources": [
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/collider/selection.csv",
+          "sha256": "6ac4337e4875ca95049a67b71e47b88b79914416116ffd257dc5d37d53c218bb",
+          "operation": "Selected rows; column order preserved"
+        }
+      ]
+    },
+    "evidence/methods/atlas_transfer.csv": {
+      "sha256": "fb7664196344daa7b4b4c5230a4403df4d7c4c7804a9451fd00a132fa7f2a73c",
+      "archive_sources": [
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/collider/transfer.csv",
+          "sha256": "9d032e5daa4b1390427e6c15f38642b7f76cc7a5a756d919c087a6bef0ada566",
+          "operation": "Selected rows; column order preserved"
+        }
+      ]
+    },
+    "evidence/methods/cms_earlier_challenges.csv": {
+      "sha256": "768bf7eddd8a4e4c4340e30d17721ae9924ba0cc19d83d8869f018726ef91efd",
+      "archive_sources": [
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/statistics/discrete/summary.json",
+          "sha256": "5516a8adc473fb07cfc18ebaced220a833c17adb19e13f6a9d63834bef9ca3fd",
+          "operation": "Two earlier challenge objects; retain every scalar"
+        }
+      ]
+    },
+    "evidence/methods/cms_null_transfer.csv": {
+      "sha256": "72986bf245c8e80314e5c97202d0da30242c25eeb225aa289a4f2bc88e76195b",
+      "archive_sources": [
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/statistics/discrete/null_validation.csv",
+          "sha256": "72986bf245c8e80314e5c97202d0da30242c25eeb225aa289a4f2bc88e76195b",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/external_inputs.csv": {
+      "sha256": "c57bebc763f7e654c2e515b764644a514280b350b9de5b7ffdd60c16a3db8109",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/model/s050/ready.json",
+          "sha256": "91896be2173ac15a314396401d63dfd1f1778b3d184e18bc71c70cd082f5a99f",
+          "operation": "Input and frozen-product identities; scoped artifact names"
+        },
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/model/s075/ready.json",
+          "sha256": "8eb36492051ede8e8cedcf42ef22f10c833c60fce4f5425057489fc712342656",
+          "operation": "Input and frozen-product identities; scoped artifact names"
+        },
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/model/s100/ready.json",
+          "sha256": "0f1caa0b48b011060933d4cc8f76ddffcbb5906c546d39e17107dcde5ca012e3",
+          "operation": "Input and frozen-product identities; scoped artifact names"
+        },
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/statistics/discrete/protocol.json",
+          "sha256": "2d60959779d5ca45c28954d2137056a93005d7873a067851f6c84b9aa1da95b4",
+          "operation": "Input and frozen-product identities; scoped artifact names"
+        }
+      ]
+    },
+    "evidence/methods/piecewise_endpoint_ratios.csv": {
+      "sha256": "6979ff890de05e40666dcf3c7a2a7fb8ad98b106885bca272a11aebbcd3c3375",
+      "archive_sources": [
+        {
+          "path": "study_results/piecewise_profile_20261210/check/correction/endpoint_ratios.csv",
+          "sha256": "6979ff890de05e40666dcf3c7a2a7fb8ad98b106885bca272a11aebbcd3c3375",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/piecewise_interval_replication.csv": {
+      "sha256": "b6d30f3163839613fcef664e05cfccefb93f7def266db0ddd0c079fb67a5cf29",
+      "archive_sources": [
+        {
+          "path": "study_results/piecewise_profile_20261210/validation/correction/corrected_replication.csv",
+          "sha256": "b6d30f3163839613fcef664e05cfccefb93f7def266db0ddd0c079fb67a5cf29",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/sources.csv": {
+      "sha256": "7709926734b0987be18d85336e78bea21bbb81871cf1324489e837b10bbd7d28"
+    },
+    "evidence/methods/spline_expected_ratios.csv": {
+      "sha256": "028ddb17321604837ae816ae26bd66f55d8288e7f407a1411c9e1635818c84e6",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/physical/open_expected_summary.csv",
+          "sha256": "028ddb17321604837ae816ae26bd66f55d8288e7f407a1411c9e1635818c84e6",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/spline_hump_nulls.csv": {
+      "sha256": "a33506f7cb84e70c2ad0d1daba53bff11c6e9fa0af7394310f319da80759ea5d",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/physical/shared_hump_scan/global_null_flags.csv",
+          "sha256": "a33506f7cb84e70c2ad0d1daba53bff11c6e9fa0af7394310f319da80759ea5d",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/spline_hump_power.csv": {
+      "sha256": "e67f6a6a3a2fc2bcb856e1b07e87cc5df43e15ed9e76df105c942ad24270989a",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/physical/shared_hump_scan/global_and_localized_power.csv",
+          "sha256": "e67f6a6a3a2fc2bcb856e1b07e87cc5df43e15ed9e76df105c942ad24270989a",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/spline_interval_inclusion.csv": {
+      "sha256": "f156ac475ec38148890652b09007e596c56e857376f91967cde768fd14132248",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/physical/pointwise_interval_inclusion.csv",
+          "sha256": "f156ac475ec38148890652b09007e596c56e857376f91967cde768fd14132248",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/methods/spline_peak_counts.csv": {
+      "sha256": "d03065391b00078d34a12562007ec9d09ec43de3215653e8d82d046ad7471e81",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/scorer/peak_mass_counts.csv",
+          "sha256": "d03065391b00078d34a12562007ec9d09ec43de3215653e8d82d046ad7471e81",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/timeline/SOURCES.md": {
+      "sha256": "15cf08b199f92ad56e4a63b5d9a7f729961246ad7424306241bed757c32fa55c",
+      "archive_sources": [
+        {
+          "path": "output/bump_challenge_criteria_20261117/README.txt",
+          "sha256": "5324ff98c373ed6becfd186ae2718d5f4508b7c5fe171145d4be1799669448ec",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "blind50_20261118/delivery/README.md",
+          "sha256": "ee64ae900c1ecaeea97a0409fb7cb03a455c015b49a653f65d269524fd729196",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "output/pdf/bump_challenge_empirical_null_20261119/validation_gate.json",
+          "sha256": "037242151a595cfd4aed1ee7226db51844cc47e411fdbc2d06d5e1638a25035c",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/bump_challenge_20261120/README.md",
+          "sha256": "7689b2dee7a499f92885385f7850cb01b75c94cc8508d7faeeea47dcd97e35c5",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/analyzer_matched_20261123/README.md",
+          "sha256": "8c1b55403757a9445851bb2b3471f60ed53ea6c06a309354689abf2331c63c74",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/matched_sideband_20261123/README.md",
+          "sha256": "515938555d600a4d367370e76d14bf793ff38c91ec93497f2e28990796d99783",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/frozen_smoothed_20261123/README.md",
+          "sha256": "38351f4123a517cb6f970a8af0827669427c786295d08c60e0159fc3b30ba406",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "output/pdf/yield_projections_20261125/README.md",
+          "sha256": "fbd78ecee3f5b6d6c7189ca63e8ed01a80a4af3ccc6a5ad8b15f40bb1288cd35",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "output/pdf/yale_yield_extension_20261125/README.md",
+          "sha256": "28a3bc7af49375374c7a5c60f8d9b1d92067c591714a95c6e763f062278db678",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/analyzer_challenge_2_20261127/analysis_note.txt",
+          "sha256": "61ab723b971c359512f12fa3b4f53693b48a9a63dc3b6a3441405ad32cbd6ad3",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/yield_transfer_20261130/report/headline_results.tex",
+          "sha256": "5e588db2457b770c5e4790953f52e32c910b551e2b41149ce4101def2dace567",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "study_results/yield_transfer_20261130/report/false70_cov_interpretation.tex",
+          "sha256": "c756ce8347705619277ac4bd249ab7a33ee63e2f081fa073e00072a775eaa092",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/segmented_transfer_20261201/README.md",
+          "sha256": "37f301eb4cb923d5b01671701a968457bb418edbf748ed043a6b5f790231b7c9",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/segmented_transfer_20261201/report/findings.tex",
+          "sha256": "340b8addaca34d1154735b4ebbcc53f4eedbd085c9e0002ad47b047a683487ed",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/segmented_transfer_20261201/report/confirmation_headline.tex",
+          "sha256": "345f17421b973aadc3605f245652c7c60ced1cab49b8eb45a0e84624a6f9ef5e",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/challenge_turnon_zero_20261207/README.md",
+          "sha256": "316f48965a87c66a79147779459304ca4413a737568bf70df716909306530b02",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/challenge_protected_reference_20261207/README.md",
+          "sha256": "2e273749fc0d7d48efcecae01faadec545b692fe97ae6bf748afb65cc60ed7c5",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/cheb15_transfer_20261208/README.txt",
+          "sha256": "b7a71358e69440f88ac489c171dd9099aaae92af77361941dd46ceb74ab5fa5a",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/ratio_open10_20261209/README.md",
+          "sha256": "022a935bddf8f7f815e5275e8c73a30ab6c5b9cdb38c576573d60ad456ed8056",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/ratio_shared10_20261209/README.md",
+          "sha256": "20e204ff4de78eadebc9660d5e580e9d7e3112fe666b8d25308ef4da041365d7",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/ratio_noknot10_20261209/README.md",
+          "sha256": "553b923d542915713050502f03278170a3bb3f347f839e60abd76e68b466e51b",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/open10_target_hybrid_20261210/README.md",
+          "sha256": "3e75f8efa377311f146e09c305e5134b88b052c03da7ebb14b13070268cd48c3",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/sensitivity_recovery_20261210/README.md",
+          "sha256": "371fe96a1e831ca04c4295763366709fa38d8b70777f69cfec55e1fd3a27db44",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/piecewise_profile_20261210/validation/correction/README.md",
+          "sha256": "3f99a43eeecba5993b81e92292db13cf2c98090b784b6589d2d1873aaedc4f41",
+          "operation": "Quoted excerpts"
+        },
+        {
+          "path": "studies/spline_spacing_hump_20261210/review/review.tex",
+          "sha256": "7eb5e8b4bdb304ed536412e02bd01723c877839b8db746c2b618a0070d4a46af",
+          "operation": "Quoted excerpts"
+        }
+      ]
+    },
+    "evidence/timeline/cross_source_20261208.csv": {
+      "sha256": "0d55f66e99fe3b6f08fd661b86b93e86c8cb6cdbf7e1bb45a4def710b0f3e6b6",
+      "archive_sources": [
+        {
+          "path": "output/pdf/one_percent_review_20261208/evidence/cross_source_full_scan.json",
+          "sha256": "5274ec803f6e2aa25a166322cf5ac3e3d1176bea380dcbddc81526005cce3607",
+          "operation": "Selected aggregation"
+        }
+      ]
+    },
+    "evidence/timeline/goodruns_truth_20261207.csv": {
+      "sha256": "1124f2f444ba269a8487c9859dfbed760895e762789cb78a5900f4ac75549ec8",
+      "archive_sources": [
+        {
+          "path": "studies/challenge_truth_review_20261207/frozen_method_summary.csv",
+          "sha256": "1124f2f444ba269a8487c9859dfbed760895e762789cb78a5900f4ac75549ec8",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/timeline/v2_bounds_20261210.csv": {
+      "sha256": "22b7ed4efbb4a5b363acbd8b8377f0d56019feee485544c65360807daf0bf81a",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/scorer/public_truth_bounds.csv",
+          "sha256": "22b7ed4efbb4a5b363acbd8b8377f0d56019feee485544c65360807daf0bf81a",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/timeline/v2_flags_20261210.csv": {
+      "sha256": "51fdf69be0f32b5005d02fefcdb607e00343f42966c6dc009aeb3a8013fa1041",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/scorer/scorer_comparison.csv",
+          "sha256": "51fdf69be0f32b5005d02fefcdb607e00343f42966c6dc009aeb3a8013fa1041",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "evidence/timeline/v2_organizer_baseline.csv": {
+      "sha256": "8269611b250113834a5fa6fe862cb5a068dd0680d33afd4367e5dc7639d96666",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/scorer/public_organizer_scores.csv",
+          "sha256": "8269611b250113834a5fa6fe862cb5a068dd0680d33afd4367e5dc7639d96666",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "figures/figure_imprint.png": {
+      "sha256": "7dfd876f85ba1f1744a2684d458ecc170d5e508a08aa720b492199f652b508e6",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/review/figure_imprint.png",
+          "sha256": "7dfd876f85ba1f1744a2684d458ecc170d5e508a08aa720b492199f652b508e6",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "figures/figure_reach.png": {
+      "sha256": "a80910b7f2da957636de4c461a043bdb420204b2c5eb1553bccad3b94ce8b3c9",
+      "archive_sources": [
+        {
+          "path": "output/pdf/spline_spacing_hump_20261210/review/figure_reach.png",
+          "sha256": "a80910b7f2da957636de4c461a043bdb420204b2c5eb1553bccad3b94ce8b3c9",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/cms_discrete.json": {
+      "sha256": "6f1354e47ae04f98278680219e9a5c285ef4f8f402ab7af4b9506ce3c67f6b2f",
+      "archive_sources": [
+        {
+          "path": "output/pdf/sensitivity_recovery_20261210/statistics/discrete/protocol.json",
+          "sha256": "2d60959779d5ca45c28954d2137056a93005d7873a067851f6c84b9aa1da95b4",
+          "operation": "Input path prefixes removed; settings and hashes preserved"
+        }
+      ]
+    },
+    "protocols/collider_gp.json": {
+      "sha256": "f4b919bec2178e324f58e01810915438241ef7d8935afa67932122eabb838c61",
+      "archive_sources": [
+        {
+          "path": "studies/sensitivity_recovery_20261210/collider/protocol.json",
+          "sha256": "f4b919bec2178e324f58e01810915438241ef7d8935afa67932122eabb838c61",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/piecewise_endpoint_correction.json": {
+      "sha256": "baa5a25f564d6a83782b97b3bb7e42c144a92173124bbdd9521bb3c65fbaeef4",
+      "archive_sources": [
+        {
+          "path": "studies/piecewise_profile_20261210/validation/correction/protocol.json",
+          "sha256": "baa5a25f564d6a83782b97b3bb7e42c144a92173124bbdd9521bb3c65fbaeef4",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/piecewise_extended_grid.json": {
+      "sha256": "8c7f8af498c9be894ddefb844033a3593693ab284c754788ac48f4869e3da417",
+      "archive_sources": [
+        {
+          "path": "studies/piecewise_u_20261210/extension_protocol.json",
+          "sha256": "8c7f8af498c9be894ddefb844033a3593693ab284c754788ac48f4869e3da417",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/piecewise_profile_fit.json": {
+      "sha256": "67571d9b11b519795e07206634158098846ea49378f8fad425114afeeb9d3136",
+      "archive_sources": [
+        {
+          "path": "studies/piecewise_profile_20261210/fit/protocol.json",
+          "sha256": "67571d9b11b519795e07206634158098846ea49378f8fad425114afeeb9d3136",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/piecewise_simultaneous.json": {
+      "sha256": "11c46a562c26f1e8eaf6f894f62ba7e868622be7afdada15d8303f29826d4f10",
+      "archive_sources": [
+        {
+          "path": "studies/piecewise_u_20261210/protocol.json",
+          "sha256": "11c46a562c26f1e8eaf6f894f62ba7e868622be7afdada15d8303f29826d4f10",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/spline_hump_scan.json": {
+      "sha256": "420cd38c75635e1205c9f6b6d1ec8d445244b47206f55da93aaca2b71416585e",
+      "archive_sources": [
+        {
+          "path": "studies/spline_spacing_hump_20261210/physical/shared_hump_scan/protocol.json",
+          "sha256": "420cd38c75635e1205c9f6b6d1ec8d445244b47206f55da93aaca2b71416585e",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/spline_shared.json": {
+      "sha256": "261a0b3f698177ecff721b59aeff2ef6c0818359c163fcfc1129c4504db9ded4",
+      "archive_sources": [
+        {
+          "path": "studies/spline_spacing_hump_20261210/physical/protocol.json",
+          "sha256": "261a0b3f698177ecff721b59aeff2ef6c0818359c163fcfc1129c4504db9ded4",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "protocols/spline_v2.json": {
+      "sha256": "a506ee7f52e3bf54bb9c5bbbc04393b776a5ec27cef396975910193f55680031",
+      "archive_sources": [
+        {
+          "path": "studies/spline_spacing_hump_20261210/scorer/protocol.json",
+          "sha256": "a506ee7f52e3bf54bb9c5bbbc04393b776a5ec27cef396975910193f55680031",
+          "operation": "Exact copy"
+        }
+      ]
+    },
+    "replay.py": {
+      "sha256": "5d4e98e39249ac98335102032a0a29ea239bc25fc438ab10fbac4787bb033c8b"
+    },
+    "replay_inputs.json": {
+      "sha256": "d557ae7506ce757ab9b27bd0a5f59abdd703719048828ad2dba44c04a1ff4636"
+    },
+    "scoring.py": {
+      "sha256": "0b436646fb6ed66baf34c2ee1962de7015809268f9076cf527e4d2b671ba5cce",
+      "archive_sources": [
+        {
+          "path": "studies/ratio1pct_challenge_20261209/transfer/score.py",
+          "sha256": "c406aa8aa6f65a81b934e0531d8bfdeeaf9d4912352cb19bef25e1b7ee0d5381",
+          "operation": "Scoring functions excerpt"
+        }
+      ]
+    },
+    "verify.py": {
+      "sha256": "1bafb1390e864bb948c249dc92a5ed0dfbc2e3d5d7176692fc6f9f201c387f73"
+    }
+  }
+}

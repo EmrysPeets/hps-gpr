@@ -1,0 +1,11 @@
+{
+  "arms":["s050","s075","s100"],
+  "spacings":[0.05,0.075,0.10],
+  "poles_MeV":[65,78,96,104,121],
+  "multiples":[0,0.25,0.5,0.75,1,1.5,2,3,4,6],
+  "bank_sha256":"46d9da8dde504a859ad1267a053163801de74273bcd66302e21acdba6244fb3f",
+  "rank":"At each predeclared mass and for each arm, train the 5% empirical signed-root threshold using signal-free parents 0..49. A heldout positive is strictly above the second-largest reference (rank <=2/51). Evaluate parents 50..99, using the same physical injection and data across arms. Bootstrap both reference and audit parent indices jointly across methods.",
+  "curve":"Complementary exploratory empirical pointwise CLs ratio (1+#{signal calibration Z<=Zobs})/(1+#{null calibration Z<=Zobs}) with independent audit null observations. Report last exclusion crossing under linear interpolation; keep right-censored endpoints and identify finite training rank floor.",
+  "injection":"65,78,96,104,121 MeV. Split each of 100 MCv2 background spectra without replacement into official selected-pair donor size and complement. Identically distribute the prescribed native signal between them using the measured local signal share. Binomially choose replaced counts and replenish with native multinomial shape. 1x is the exact measured-sideband fixed s050 conditional Asimov U90. Null and 1,2x seeds reproduce prior matched MCv2 study. Fit donor shape and derivative for each pair/injection. Frozen prior factors; native conditional estimator updates with that mean.",
+  "open":"All 181 poles (60-240). Matching native fitted core, full unsplit receiver for fixed and exact disjoint complement plus donor refits for shared. Compare conditional Asimov endpoints in selected pairs and epsilon^2 with shared residual GP variance and length; include direct refit of each shared expected endpoint."
+}

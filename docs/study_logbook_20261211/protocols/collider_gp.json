@@ -1,0 +1,14 @@
+{
+  "frozen_before_target_scoring": true,
+  "fit_support_MeV": [40.375,299.75],
+  "tested_poles_MeV": [60,240,1],
+  "target": "Full searched histogram exactly once. Detector-MC prior or log-GP only. No measured donor used by either estimator.",
+  "training": "MC degree-2 and MCfit57 signal-free calibration rows 0-29 in each. No labelled or measured target in selection.",
+  "reference": "MC rows 30-64 per family form scan-max references. Conservative global rank = larger of the two add-one ranks.",
+  "holdout": "MC rows 65-99 per family, ratio-bank rows 20-99, both previously revealed 50-spectrum challenges sharing a measured ancestor, the latest aggregate-truth-only challenge, measured open data",
+  "atlas": "Count-space simultaneous Gaussian signal plus RBF-constrained background about independent smooth detector MC; free normalization. Length 3,5,8,12 times regional median reconstructed width; GP sd 0.003,0.015,0.06 times regional median continuum. Regions 60-89,90-159,160-240. Minimize median quadrature of model error and absolute MC spurious-signal envelope among candidates with max |training bias|/model error <= 0.5. If none pass, display minimax failure. Inspect true injection response separately.",
+  "cms_spectrum": "Barr-Liu inspired log-mass/log-count RBF ridge. Zero mean with free offset. Fix c=1,16 or 256 and length=0.10,0.25,0.50 by null training as below. Diagonal f_i/(sqrt(b_i)*log(b_i)), directly added as variance regularizer. HPS turn-on ends at predeclared 80 MeV; tune f=1,0.3,0.1 below that point; use 1 elsewhere. Compare genuinely frozen alpha=1 and tuned alpha. Count proxy b from independent smooth MC fixes penalty. Fit MC signal template jointly through a log-space score. Statistical score error uses multinomial delta propagation. Regional spurious signal in training included in total error on all arms. Select a single grid combination minimizing worst training spurious signal / statistical error, then median total width in case of a tie. Identical selection for alpha=1.",
+  "statistics": "Each arm carries the per-pole maximum absolute mean fitted yield over the two MC training families in quadrature. Model widths and zero-centered Wald 90% CLs projections are diagnostics; independent sampled median/finite-signal CLs and source-specific residual bias are evaluated separately. No further tuning on truth or open data.",
+  "injections": "Full-spectrum multinomial experiments on the frozen ratio probability and on a smooth independent Monte Carlo parent (training MC pooled per family), 5 anchors 66,96,134,180,236 MeV and paired nulls. Fixed total and native flow. Separate deterministic physical D/H split check.",
+  "source_references": ["https://arxiv.org/abs/2601.21361","https://doi.org/10.1140/epjc/s10052-025-14574-3"]
+}

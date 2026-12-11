@@ -1,0 +1,49 @@
+{
+  "title": "CMS-inspired HPS discrete profile of a binned Poisson signal plus continuum",
+  "source": "CMS HIG-17-013 section 5, https://arxiv.org/pdf/1811.08459; Dauncey et al., https://doi.org/10.1088/1748-0221/10/04/P04015",
+  "candidates": "Fixed six candidates in each window, degrees 2, 3 and 4: Chebyshev in linear mass for count density, and detector-MC times Chebyshev in log mass for the data/MC normalization and shape. An overall scale and coefficients float simultaneously with the signed native signal yield A. Full reconstructed template is retained within the measured window without renormalization. All candidates use exactly the same |m-center| <= 10 native core width bins within the full 36--299.75 MeV histogram. Background and total rate must remain positive.",
+  "objective": "Exact binned Poisson deviance + one unit per free background coefficient. Minimize across candidate continuous parameters and model index at each signal yield. q0 or signed root use separately profiled null and free minima. For central sensitivity reselect a purely background model by penalized deviance on the expected shape in each window, construct the model-implied background Asimov, and solve the discrete-envelope q_A = norm.ppf(.95)^2. This is a conditional nominal expected 90% CLs approximation and cannot establish coverage.",
+  "calibration": "Predeclare 600 raw40 fixed-total full-exposure nulls for global rank/threshold, independent 600 raw40; MC families use toys 0--49 to define stand-alone scan-max references, 50--99 for validation. Also report global rank under raw40 for independent MC and old truth-known challenge. MC mean for nominal Asimov is the first 50 MC nulls. Old challenge goodruns and goodruns_v2 are retrospective tests, truth only in scoring. Differential detection in injections uses the frozen raw40 cutoff. No observed physics result. Latest v2 is scored only without per-toy truth.",
+  "differences": "HPS fit is locally binned and uses the reconstructed dielectron signal and six HPS polynomial candidates; CMS used multiple continuum families, data-based order range and a fixed-shape Drell-Yan component for 13-TeV photon events.",
+  "inputs": {
+    "official_raw40": {
+      "path": "model.npz",
+      "sha256": "a8e85be819fb0b5760ed636971881bc6b9a02b8526c6c16eaf8d5c2798aa9a85"
+    },
+    "detector_mc": {
+      "path": "continuum.npz",
+      "sha256": "12d03a85edb6b29d3e5d8c6687b6df0c2af0fdc53ada6f96daf782e7f69948f9"
+    },
+    "signal": {
+      "path": "2021_signal_templates_MeV.npz",
+      "sha256": "cb79b45fdc3d1aa712ae056ed5ec202cdb59c83c0ec22b5481abb59f34600fa9"
+    },
+    "mcv2": {
+      "path": "calib100_mcv2_10pct.npz",
+      "sha256": "46d9da8dde504a859ad1267a053163801de74273bcd66302e21acdba6244fb3f"
+    },
+    "mcfit57": {
+      "path": "calib100_mcfit57_10pct.npz",
+      "sha256": "63670918f45f1afbc50f6f94fe886406c92dada17bc6b20a9c4461df61f83496"
+    },
+    "goodruns": {
+      "path": "goodruns.npz",
+      "sha256": "3f5670cbb0e84a9c5c63c5495fa8df3eb342cfd32e1db95a0d64b09df0ebdcc5"
+    },
+    "goodruns_v2": {
+      "path": "goodruns_v2.npz",
+      "sha256": "cd722c1e3ef225d0b6f47290d287c6bf8c706a9a95765df696f99742cbcfbd10"
+    },
+    "latest_v2": {
+      "path": "challenge50_data_10pct_v2.npz",
+      "sha256": "f24ca543a6887c3cb782b58fddcd5fde1a1f526ebe52d1ac53453c774b31185f"
+    }
+  },
+  "seed": [
+    20261210,
+    6273,
+    109
+  ],
+  "reference_raw40_n": 600,
+  "validation_raw40_n": 600
+}
